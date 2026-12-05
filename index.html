@@ -135,6 +135,50 @@
 
 </div>
 
+<div id="expenseModal" class="modal">
+
+    <div class="modal-content">
+
+        <span id="closeModal" class="close">&times;</span>
+
+        <h2>Add New Expense</h2>
+
+        <form id="expenseForm">
+
+            <input
+                type="text"
+                id="description"
+                placeholder="Expense description"
+                required
+            >
+
+            <select id="paidBy">
+                <option value="Diksha">Diksha</option>
+                <option value="Alisha">Alisha</option>
+            </select>
+
+            <input
+                type="number"
+                id="amount"
+                placeholder="Amount"
+                min="1"
+                required
+            >
+
+            <input type="date" id="expenseDate" required>
+
+            <button type="submit">Save Expense</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="app.js"></script>
+
 </body>
 
 </html>
