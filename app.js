@@ -132,3 +132,41 @@ document.getElementById("expenseForm").addEventListener("submit", event => {
     showToast("Expense added successfully!");
 
 });
+document.getElementById("expenseSearch").addEventListener("input", event => {
+
+    const searchValue = event.target.value.toLowerCase();
+
+    const filteredExpenses = expenses.filter(expense => {
+
+        return expense.description.toLowerCase().includes(searchValue);
+
+    });
+
+    const table = document.getElementById("expenseTable");
+
+    table.innerHTML = "";
+
+    filteredExpenses.forEach(expense => {
+
+        const row = document.createElement("tr");
+
+        [
+            expense.description,
+            expense.paidBy,
+            `₹${expense.amount}`,
+            expense.date
+        ].forEach(value => {
+
+            const cell = document.createElement("td");
+
+            cell.textContent = value;
+
+            row.appendChild(cell);
+
+        });
+
+        table.appendChild(row);
+
+    });
+
+});
