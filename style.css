@@ -14,3 +14,34 @@ body {
     display: flex;
     min-height: 100vh;
 }
+
+.sidebar {
+    width: 240px;
+    background: #202b46;
+    color: white;
+    padding: 25px 18px;
+}
+
+.logo {
+    font-size: 25px;
+    margin-bottom: 40px;
+    color: #8fc7ff;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar nav a {
+    color: #d8dfed;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 7px;
+}
+
+.sidebar nav a:hover {
+    background: #344565;
+    color: white;
+}
