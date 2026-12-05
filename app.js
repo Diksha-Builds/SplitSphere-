@@ -64,3 +64,14 @@ function showToast(message) {
     }, 2500);
 
 }
+function addActivity(message) {
+
+    const activityList = document.getElementById("activityList");
+
+    const item = document.createElement("li");
+
+    item.textContent = message;
+
+    activityList.prepend(item);
+
+}
