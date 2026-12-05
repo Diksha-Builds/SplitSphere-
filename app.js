@@ -88,3 +88,47 @@ document.getElementById("closeModal").addEventListener("click", () => {
     modal.style.display = "none";
 
 });
+document.getElementById("expenseForm").addEventListener("submit", event => {
+
+    event.preventDefault();
+
+    const description =
+        document.getElementById("description").value.trim();
+
+    const paidBy =
+        document.getElementById("paidBy").value;
+
+    const amount =
+        Number(document.getElementById("amount").value);
+
+    const date =
+        document.getElementById("expenseDate").value;
+
+    if (!description || !Number.isFinite(amount) || amount <= 0 || !date) {
+
+        showToast("Please enter valid expense details.");
+
+        return;
+
+    }
+
+    expenses.push({
+        description,
+        paidBy,
+        amount,
+        date
+    });
+
+    displayExpenses();
+
+    updateDashboard();
+
+    addActivity(`${description} expense was added.`);
+
+    modal.style.display = "none";
+
+    event.target.reset();
+
+    showToast("Expense added successfully!");
+
+});
