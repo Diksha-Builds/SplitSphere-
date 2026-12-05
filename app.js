@@ -170,3 +170,25 @@ document.getElementById("expenseSearch").addEventListener("input", event => {
     });
 
 });
+document.getElementById("editBudgetBtn").addEventListener("click", () => {
+
+    const newBudget = Number(
+        prompt("Enter your monthly budget:", monthlyBudget)
+    );
+
+    if (Number.isFinite(newBudget) && newBudget > 0) {
+
+        monthlyBudget = newBudget;
+
+        updateDashboard();
+
+        addActivity("Monthly budget updated.");
+
+        showToast("Budget updated successfully!");
+
+    }
+
+});
+displayExpenses();
+
+updateDashboard();
