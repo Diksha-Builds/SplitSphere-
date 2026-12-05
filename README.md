@@ -1,5 +1,3 @@
-# SplitSphere-
-
 # SplitSphere – A Peer Expense Splitting and Transaction Optimization System
 
 ## About the Project
