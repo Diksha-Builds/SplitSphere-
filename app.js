@@ -16,3 +16,36 @@ let expenses = [
 let monthlyBudget = 20000;
 
 console.log("SplitSphere dashboard initialized");
+
+function displayExpenses() {
+
+    const table = document.getElementById("expenseTable");
+
+    table.innerHTML = "";
+
+    expenses.forEach(expense => {
+
+        const row = document.createElement("tr");
+
+        const values = [
+            expense.description,
+            expense.paidBy,
+            `₹${expense.amount}`,
+            expense.date
+        ];
+
+        values.forEach(value => {
+
+            const cell = document.createElement("td");
+
+            cell.textContent = value;
+
+            row.appendChild(cell);
+
+        });
+
+        table.appendChild(row);
+
+    });
+
+}
