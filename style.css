@@ -79,3 +79,33 @@ body {
     display: grid;
     place-items: center;
 }
+
+section {
+    margin-bottom: 35px;
+}
+
+section h2 {
+    margin-bottom: 18px;
+}
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.summary-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.summary-card p {
+    color: #788196;
+    margin-bottom: 12px;
+}
+
+.summary-card h2 {
+    color: #263e68;
+}
