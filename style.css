@@ -45,3 +45,37 @@ body {
     background: #344565;
     color: white;
 }
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+.topbar,
+.section-heading,
+.profile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.topbar {
+    margin-bottom: 35px;
+}
+
+.topbar p {
+    color: #788196;
+    margin-top: 6px;
+}
+
+.avatar {
+    background: #344d78;
+    color: white;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
