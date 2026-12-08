@@ -148,3 +148,38 @@ th {
     color: #65718a;
     background: #f9fafc;
 }
+
+.panel {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+}
+
+#budgetProgress {
+    height: 12px;
+    background: #3a9b78;
+    border-radius: 20px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 420px;
+}
+
+.close {
+    float: right;
+    font-size: 25px;
+    cursor: pointer;
+}
