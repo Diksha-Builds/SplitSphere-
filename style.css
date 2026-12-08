@@ -109,3 +109,42 @@ section h2 {
 .summary-card h2 {
     color: #263e68;
 }
+
+button {
+    border: none;
+    background: #365b96;
+    color: white;
+    padding: 11px 17px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #263f6d;
+}
+
+#expenseSearch {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce1ea;
+    border-radius: 7px;
+    margin: 15px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 16px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+th {
+    color: #65718a;
+    background: #f9fafc;
+}
