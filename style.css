@@ -247,3 +247,35 @@ th {
     line-height: 1.6;
     margin-bottom: 30px;
 }
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.auth-input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #dcdce5;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.auth-input:focus {
+    border-color: #5b4bdb;
+    box-shadow: 0 0 0 3px rgba(91, 75, 219, 0.12);
+}
