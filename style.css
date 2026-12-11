@@ -298,3 +298,32 @@ th {
     color: #5b4bdb;
     text-decoration: none;
 }
+
+.auth-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #5b4bdb;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.auth-button:hover {
+    background: #4838c5;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #666666;
+}
+
+.auth-footer a {
+    color: #5b4bdb;
+    font-weight: 600;
+    text-decoration: none;
+}
