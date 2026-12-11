@@ -231,3 +231,19 @@ th {
     border-radius: 16px;
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
 }
+
+.auth-brand {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    color: #5b4bdb;
+    margin-bottom: 10px;
+}
+
+.auth-subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #777777;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
