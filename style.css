@@ -279,3 +279,22 @@ th {
     border-color: #5b4bdb;
     box-shadow: 0 0 0 3px rgba(91, 75, 219, 0.12);
 }
+
+.auth-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+.remember-option {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #555555;
+}
+
+.forgot-link {
+    color: #5b4bdb;
+    text-decoration: none;
+}
