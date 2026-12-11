@@ -222,3 +222,12 @@ th {
     padding: 30px 20px;
     background: #f4f5fb;
 }
+
+.auth-card {
+    width: 100%;
+    max-width: 440px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
