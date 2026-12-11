@@ -211,3 +211,14 @@ th {
     }
 
 }
+
+/* Authentication Page */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background: #f4f5fb;
+}
