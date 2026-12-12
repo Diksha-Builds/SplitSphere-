@@ -12,3 +12,16 @@ const loginForm = document.getElementById("loginForm");
 const loginEmail = document.getElementById("loginEmail");
 const loginPassword = document.getElementById("loginPassword");
 const rememberMe = document.getElementById("rememberMe");
+// Handle login form submission
+
+if (loginForm) {
+
+    loginForm.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        console.log("Login form submitted");
+
+    });
+
+}
