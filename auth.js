@@ -37,3 +37,8 @@ if (email === "" || password === "") {
     return;
 
 }
+// Retrieve registered demo accounts
+
+const users = JSON.parse(
+    localStorage.getItem("splitSphereUsers") || "[]"
+);
