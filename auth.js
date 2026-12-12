@@ -58,3 +58,18 @@ if (!currentUser) {
     return;
 
 }
+// Save current demo session
+
+localStorage.setItem(
+    "splitSphereCurrentUser",
+    JSON.stringify({
+        name: currentUser.name,
+        email: currentUser.email
+    })
+);
+
+if (rememberMe && rememberMe.checked) {
+
+    sessionStorage.setItem("splitSphereRemembered", "true");
+
+}
