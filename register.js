@@ -47,9 +47,22 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
             // Retrieve existing users
-            let users = JSON.parse(
-                localStorage.getItem("splitSphereUsers") || "[]"
-            );
+            let users = [];
+
+            try {
+                users = JSON.parse(
+                    localStorage.getItem("splitSphereUsers") || "[]"
+                );
+
+                if (!Array.isArray(users)) {
+                    users = [];
+                }
+
+            } catch (error) {
+                console.error("Unable to retrieve users:", error);
+                alert("Unable to access registered accounts.");
+                return;
+            }
 
             // Check for existing email
             const existingUser = users.find(function (user) {
