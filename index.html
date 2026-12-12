@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SplitSphere | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="app-container">
+
+    <aside class="sidebar">
+
+        <h2 class="logo">SplitSphere</h2>
+
+        <nav>
+            <a href="#overview">Overview</a>
+            <a href="#expenses">Expenses</a>
+            <a href="#settlements">Settlements</a>
+            <a href="#budget">Monthly Budget</a>
+            <a href="#flatmates">Flatmates</a>
+            <a href="#history">Activity History</a>
+        </nav>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+    <div>
+        <h1>Dashboard</h1>
+        <p>Manage your shared household expenses.</p>
+    </div>
+
+    <div class="profile">
+        <span>Welcome back!</span>
+        <div class="avatar">D</div>
+    </div>
+
+</header>
+
+<section id="overview">
+
+    <h2>Overview</h2>
+
+    <div class="summary-cards">
+
+        <div class="summary-card">
+            <p>Total Expenses</p>
+            <h2 id="totalExpenses">₹0</h2>
+        </div>
+
+        <div class="summary-card">
+            <p>Your Share</p>
+            <h2 id="yourShare">₹0</h2>
+        </div>
+
+        <div class="summary-card">
+            <p>Pending Settlements</p>
+            <h2 id="pendingSettlements">₹0</h2>
+        </div>
+
+        <div class="summary-card">
+            <p>Monthly Budget</p>
+            <h2 id="monthlyBudget">₹20,000</h2>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="expenses">
+
+    <div class="section-heading">
+        <h2>Recent Expenses</h2>
+        <button id="addExpenseBtn">+ Add Expense</button>
+    </div>
+
+    <input
+        type="text"
+        id="expenseSearch"
+        placeholder="Search expenses..."
+    >
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Description</th>
+                <th>Paid By</th>
+                <th>Amount</th>
+                <th>Date</th>
+            </tr>
+        </thead>
+
+        <tbody id="expenseTable"></tbody>
+
+    </table>
+
+</section>
+
+<section id="settlements">
+    <h2>Settlements</h2>
+    <p>Track payments between flatmates.</p>
+</section>
+
+<section id="budget">
+    <h2>Monthly Budget</h2>
+    <h3 id="budgetText">₹0 / ₹20,000</h3>
+    <button id="editBudgetBtn">Edit Budget</button>
+    <div id="budgetProgress"></div>
+    <p id="budgetStatus">Budget is within the limit.</p>
+</section>
+
+<section id="flatmates">
+    <h2>Flatmates</h2>
+    <p>Diksha</p>
+    <p>Alisha</p>
+    <button id="inviteBtn">Invite Flatmate</button>
+</section>
+
+<section id="history">
+    <h2>Activity History</h2>
+    <ul id="activityList"></ul>
+</section>
+
+    </main>
+
+</div>
+
+<div id="expenseModal" class="modal">
+
+    <div class="modal-content">
+
+        <span id="closeModal" class="close">&times;</span>
+
+        <h2>Add New Expense</h2>
+
+        <form id="expenseForm">
+
+            <input
+                type="text"
+                id="description"
+                placeholder="Expense description"
+                required
+            >
+
+            <select id="paidBy">
+                <option value="Diksha">Diksha</option>
+                <option value="Alisha">Alisha</option>
+            </select>
+
+            <input
+                type="number"
+                id="amount"
+                placeholder="Amount"
+                min="1"
+                required
+            >
+
+            <input type="date" id="expenseDate" required>
+
+            <button type="submit">Save Expense</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
