@@ -73,3 +73,8 @@ if (rememberMe && rememberMe.checked) {
     sessionStorage.setItem("splitSphereRemembered", "true");
 
 }
+// Redirect to dashboard after successful login
+
+alert("Login successful! Welcome to SplitSphere.");
+
+window.location.href = "index.html";
