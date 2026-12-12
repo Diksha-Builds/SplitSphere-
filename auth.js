@@ -20,7 +20,10 @@ if (loginForm) {
 
         event.preventDefault();
 
-        console.log("Login form submitted");
+        const email = loginEmail.value.trim().toLowerCase();
+const password = loginPassword.value;
+
+console.log("Entered email:", email);
 
     });
 
