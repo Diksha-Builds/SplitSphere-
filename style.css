@@ -369,3 +369,33 @@ th {
 #registerForm .auth-button {
     margin-top: 0;
 }
+
+/* Toast Notifications */
+
+.toast {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #263e68;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    max-width: calc(100% - 40px);
+}
+
+/* Expense Table Responsive */
+
+#expenses {
+    overflow-x: auto;
+}
+
+#expenses table {
+    min-width: 550px;
+}
+
+.modal {
+    z-index: 999;
+}
