@@ -173,6 +173,7 @@ th {
     background: rgba(0, 0, 0, 0.5);
     justify-content: center;
     align-items: center;
+    z-index: 999;
 }
 
 .modal-content {
@@ -360,6 +361,7 @@ th {
 
 #registerForm {
     width: 100%;
+    margin-top: 25px;
 }
 
 #registerForm .form-group {
@@ -367,10 +369,20 @@ th {
 }
 
 #registerForm .auth-button {
-    margin-top: 0;
+    margin-top: 8px;
 }
 
-/* Toast Notifications */
+/* Registration Responsive Styling */
+
+@media (max-width: 480px) {
+    #registerForm {
+        gap: 15px;
+    }
+}
+
+/* ==============================
+   Toast Notifications
+================================= */
 
 .toast {
     display: none;
@@ -386,7 +398,9 @@ th {
     max-width: calc(100% - 40px);
 }
 
-/* Expense Table Responsive */
+/* ==============================
+   Expense Table Responsive
+================================= */
 
 #expenses {
     overflow-x: auto;
@@ -394,8 +408,4 @@ th {
 
 #expenses table {
     min-width: 550px;
-}
-
-.modal {
-    z-index: 999;
 }
