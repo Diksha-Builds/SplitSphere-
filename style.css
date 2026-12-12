@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -9,6 +10,10 @@ body {
     background: #f4f6fa;
     color: #252a34;
 }
+
+/* ==============================
+   Dashboard Layout
+================================= */
 
 .app-container {
     display: flex;
@@ -184,16 +189,17 @@ th {
     cursor: pointer;
 }
 
-@media (max-width: 900px) {
+/* ==============================
+   Dashboard Responsive Styling
+================================= */
 
+@media (max-width: 900px) {
     .summary-cards {
         grid-template-columns: repeat(2, 1fr);
     }
-
 }
 
 @media (max-width: 600px) {
-
     .app-container {
         flex-direction: column;
     }
@@ -209,10 +215,11 @@ th {
     .summary-cards {
         grid-template-columns: 1fr;
     }
-
 }
 
-/* Authentication Page */
+/* ==============================
+   Authentication Page
+================================= */
 
 .auth-container {
     min-height: 100vh;
@@ -328,8 +335,11 @@ th {
     text-decoration: none;
 }
 
-@media (max-width: 480px) {
+/* ==============================
+   Authentication Responsive Styling
+================================= */
 
+@media (max-width: 480px) {
     .auth-card {
         padding: 28px 22px;
     }
@@ -342,5 +352,20 @@ th {
         flex-wrap: wrap;
         gap: 10px;
     }
+}
 
+/* ==============================
+   Registration Page
+================================= */
+
+#registerForm {
+    width: 100%;
+}
+
+#registerForm .form-group {
+    width: 100%;
+}
+
+#registerForm .auth-button {
+    margin-top: 0;
 }
