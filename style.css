@@ -344,3 +344,25 @@ th {
     }
 
 }
+
+/* Registration Page */
+
+#registerForm {
+    margin-top: 25px;
+}
+
+#registerForm .auth-button {
+    margin-top: 8px;
+}
+
+#registerForm .form-group {
+    width: 100%;
+}
+
+@media (max-width: 480px) {
+
+    #registerForm {
+        gap: 15px;
+    }
+
+}
