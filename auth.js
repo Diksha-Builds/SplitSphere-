@@ -28,3 +28,12 @@ console.log("Entered email:", email);
     });
 
 }
+// Validate login fields
+
+if (email === "" || password === "") {
+
+    alert("Please enter both email and password.");
+
+    return;
+
+}
