@@ -42,3 +42,19 @@ if (email === "" || password === "") {
 const users = JSON.parse(
     localStorage.getItem("splitSphereUsers") || "[]"
 );
+// Verify login credentials
+
+const currentUser = users.find(function (user) {
+
+    return user.email === email &&
+           user.password === password;
+
+});
+
+if (!currentUser) {
+
+    alert("Invalid email or password.");
+
+    return;
+
+}
