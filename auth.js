@@ -27,9 +27,22 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
             // Retrieve registered demo accounts
-            const users = JSON.parse(
-                localStorage.getItem("splitSphereUsers") || "[]"
-            );
+            let users = [];
+
+            try {
+                users = JSON.parse(
+                    localStorage.getItem("splitSphereUsers") || "[]"
+                );
+
+                if (!Array.isArray(users)) {
+                    users = [];
+                }
+
+            } catch (error) {
+                console.error("Unable to retrieve users:", error);
+                alert("Unable to access registered accounts.");
+                return;
+            }
 
             // Verify login credentials
             const currentUser = users.find(function (user) {
